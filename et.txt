@@ -1,0 +1,15 @@
+school_project/
+
+organization
+AcademicYear
+User - student , teacher
+
+
+
+
+│
+├── accounts/        # User, Roles
+├── students/        # Student, Enrollment
+├── teachers/        # Teacher, TeacherSubject
+├── academics/       # Class, Section, Subject, AcademicYear
+├── core/            # shared utils (optional)
